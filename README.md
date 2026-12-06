@@ -1,4 +1,4 @@
-# 🏋️‍♂️ Hubert Strękowski
+# Hubert Strękowski
 
 **<h4>`  Full Stack Developer  `</h4>**
 
@@ -10,7 +10,7 @@ Currently learning **Docker** and **Kubernetes** to build, deploy and run full-s
 
 #
 
-### 🛠 Tech Stack
+### Tech Stack
 
 <img align="left" width="40px;" style="padding-right: 30px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-plain.svg" />
 <img align="left" width="40px;" style="padding-right: 30px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" />
